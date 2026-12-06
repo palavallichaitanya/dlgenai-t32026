@@ -1,0 +1,30 @@
+# Python environments and generated files
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.log
+
+# Credentials and local settings
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+!.streamlit/config.toml
+
+# Experiment tracking and model outputs
+wandb/
+checkpoints/
+outputs/
+models/*.pt
+models/*.pth
+models/*.safetensors
+wandb_export_*.csv
+submission*.csv
+
+# Kaggle competition data (download locally; do not commit)
+public/train/
+public/test/
+public/train.csv
+public/test.csv
+public/*.zip

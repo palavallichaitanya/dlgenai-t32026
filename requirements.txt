@@ -1,0 +1,10 @@
+numpy
+pandas
+Pillow
+scikit-learn
+scipy
+segmentation-models-pytorch
+torch
+torchvision
+wandb
+streamlit
